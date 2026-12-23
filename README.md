@@ -4,17 +4,23 @@ A full-stack AI chat application starter built with **React + TypeScript** and *
 
 ## Get the complete source
 
-The complete project is packaged as `nexus-ai-source.tar.gz.b64` in this repository. It is base64-encoded so it can be stored through GitHub's text-file interface.
+The complete project archive is stored in seven base64 text parts in this repository. From a terminal opened in the repository root, concatenate and decode them:
 
-Download that file, then decode it:
+### Linux
 
 ```bash
-base64 -d nexus-ai-source.tar.gz.b64 > nexus-ai-source.tar.gz
+cat nexus-ai-source.tar.gz.b64.part* | base64 -d > nexus-ai-source.tar.gz
 tar -xzf nexus-ai-source.tar.gz
 cd nexus-ai
 ```
 
-On macOS, use `base64 -D -i nexus-ai-source.tar.gz.b64 -o nexus-ai-source.tar.gz`.
+### macOS
+
+```bash
+cat nexus-ai-source.tar.gz.b64.part* | base64 -D > nexus-ai-source.tar.gz
+tar -xzf nexus-ai-source.tar.gz
+cd nexus-ai
+```
 
 ## Included
 
